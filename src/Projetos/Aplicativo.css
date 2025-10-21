@@ -1,0 +1,119 @@
+.tela-login{
+	-fx-background-color: linear-gradientlinear-gradient(from 25% 25% to 100% 100%, #201DAD, #9C28C7);
+	-fx-font-family: Lora;
+}
+
+.fundo-todolist{
+	-fx-background-color: blue;
+}
+
+.fonte{
+	-fx-text-fill: white;
+	-fx-font-size: 36px;	
+	-fx-cursor:hand;
+}
+.fonte:hover{
+	-fx-text-fill:purple;
+}
+
+.fonte2{
+	-fx-text-fill: white;
+	-fx-font-size: 24px;
+}
+
+.botao1{
+		-fx-background-color: black;
+		-fx-font-weight: bold;
+    	-fx-font-size: 20px;
+    	-fx-text-fill: green;
+    	-fx-min-width: 30px;
+    	-fx-min-height: 15px;
+    	-fx-background-radius: 15px;	
+    	-fx-cursor:hand;
+    	-fx-transition: all 2s;
+	}
+	
+	.botao2{
+		-fx-background-color: black;
+		-fx-font-weight: bold;
+    	-fx-font-size: 20px;
+    	-fx-text-fill: red;
+    	-fx-min-width: 30px;
+    	-fx-min-height: 15px;
+    	-fx-background-radius: 15px;
+    	-fx-cursor:hand;	
+	}
+	
+	.botao1:hover{
+	-fx-background-color: lightgray;
+	-fx-text-fill: green;
+	-fx-transition: all 2s;
+	}
+	
+	.botao2:hover{
+	-fx-background-color: lightgray;
+	-fx-text-fill: red;
+	 
+	}
+	
+	.dados{
+	-fx-min-height: 35px;
+	-fx-font-size: 18px;
+	}
+	 .tarefas{
+	 -fx-background-color: lightblue;
+	 -fx-min-height: 30px;
+	-fx-font-size: 20px;
+	-fx-text-fill: rgb(128, 0, 255);
+	 }
+	 
+	 .bt-a{
+	 -fx-background-color: black;
+		-fx-font-weight: bold;
+    	-fx-font-size: 20px;
+    	-fx-text-fill: green;
+    	-fx-min-width: 30px;
+    	-fx-min-height: 15px;
+    	-fx-background-radius: 15px;
+    	-fx-cursor:hand;
+	 }
+	 
+	 .bt-r{
+	 -fx-background-color: black;
+		-fx-font-weight: bold;
+    	-fx-font-size: 20px;
+    	-fx-text-fill: red;
+    	-fx-min-width: 30px;
+    	-fx-min-height: 15px;
+    	-fx-background-radius: 15px;
+    	-fx-cursor:hand;
+	 }
+	 
+	 .bt-s{
+	 -fx-background-color: black;
+		-fx-font-weight: bold;
+    	-fx-font-size: 20px;
+    	-fx-text-fill: yellow;
+    	-fx-min-width: 30px;
+    	-fx-min-height: 15px;
+    	-fx-background-radius: 15px;
+    	-fx-cursor:hand;
+	 }
+	 
+	 .bt-a:hover{
+	 	-fx-background-color: lightgray;
+		-fx-font-weight: bold;
+    	-fx-text-fill: green;
+     }
+     
+     .bt-r:hover{
+	 	-fx-background-color: lightgray;
+		-fx-font-weight: bold;
+    	-fx-text-fill: red;
+     }
+     
+     .bt-s:hover{
+	 	-fx-background-color: lightgray;
+		-fx-font-weight: bold;
+    	-fx-text-fill: yellow;
+     }
